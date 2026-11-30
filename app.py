@@ -1393,12 +1393,6 @@ def webhook():
                     handle_repair_inquiry(user_id, reply_token, store_key=store_key)
                 elif text.isdigit():
                     handle_record_number_inquiry(user_id, text, reply_token, store_key=store_key)
-                else:
-                    send_line_reply(
-                        reply_token,
-                        "メッセージありがとうございます。\n修理状況を確認する場合は「修理問い合わせ」と送信してください。",
-                        store_key=store_key or "okayama"
-                    )
             elif message.get("type") == "location":
                 handle_location_message(user_id, reply_token, message, store_key=store_key)
 
