@@ -951,7 +951,7 @@ def build_estimate_flex_message(record, app_id=KINTONE_APP_ID):
         tc(f"機番：{getvalue(record, 'serial', '') or '未入力'}"),
         tc("故障内容", weight="bold", color="#06C755", margin="md"),
         tc(shorten_text(issue_text, 70)),
-        info_box("お見積り金額", format_yen(getvalue(record, 'mitsumorikingaku', '')), "#06C755", "#F3FFF7"),
+        info_box("お見積り金額(税別)", format_yen(getvalue(record, 'mitsumorikingaku', '')), "#06C755", "#F3FFF7"),
         tc("お見積り内容", weight="bold", color="#06C755", margin="md"),
         tc(shorten_text(getvalue(record, 'mitsumorinaiyo', ''), 80))
     ]
